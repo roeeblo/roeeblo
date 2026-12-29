@@ -1,38 +1,36 @@
 
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Roee%20Bloch&fontSize=40&fontAlignY=35&animation=fadeIn)
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Backend+%26+Cloud+Engineering;AWS+%7C+DevOps+%7C+Linux;AI+Agents+%7C+MCP+%7C+IoT;Building+Real-World+Systems)
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Computer+Science+Graduate;Python+%7C+JavaScript+%7C+Backend;AWS+%7C+Linux+%7C+DevOps;AI+Agents+%7C+MCP+%7C+IoT)
 
 ---
 
 ## 👨‍💻 About Me
 
-B.Sc. Computer Science graduate from **Holon Institute of Technology (2022–2025)**.
+I'm a **B.Sc. Computer Science graduate** from **Holon Institute of Technology (2022–2025)**.
 
-Focused on **Backend Development, Cloud Infrastructure, DevOps, and AI Engineering**.
+My main interests are **Backend Development, Cloud Infrastructure, DevOps, and AI-powered systems**.
 
-I enjoy building end-to-end systems combining backend services, AWS, AI agents, databases, and IoT devices — from development and deployment to automation and troubleshooting.
+I work with **Python, JavaScript, PostgreSQL, AWS, and Linux**, integrating backend services, cloud infrastructure, AI agents, and IoT devices.
+
+I enjoy understanding how systems work end-to-end — from writing code and designing databases to deploying services, automating workflows, and troubleshooting real-world problems.
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technologies & Skills
 
-### 💻 Languages & Backend
+### 💻 Programming & Backend
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=sharp&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![SQL](https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 
-### ☁️ AWS & Cloud
+**Concepts:** REST APIs, backend services, asynchronous workflows, WebSockets, database integration, and automation.
+
+### ☁️ AWS & Cloud Infrastructure
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![EC2](https://img.shields.io/badge/EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white)
@@ -43,39 +41,72 @@ I enjoy building end-to-end systems combining backend services, AWS, AI agents, 
 ![IAM](https://img.shields.io/badge/IAM-232F3E?style=for-the-badge)
 ![AgentCore](https://img.shields.io/badge/AgentCore-FF9900?style=for-the-badge)
 
-### 🚀 DevOps & Infrastructure
+Working with cloud servers, serverless functions, scheduled workflows, databases, IAM permissions, security groups, and AWS-based AI-agent infrastructure.
+
+### 🐧 Linux, DevOps & Networking
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=for-the-badge&logo=tailscale&logoColor=white)
-![Nginx](https://img.shields.io/badge/NGINX-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![SSH](https://img.shields.io/badge/SSH-333333?style=for-the-badge)
 ![systemd](https://img.shields.io/badge/systemd-555555?style=for-the-badge)
+
+**Concepts:** Linux administration, SSH, systemd, cron, Git workflows, CI/CD, automated testing, deployment, rollback, remote networking, and troubleshooting.
 
 ### 🤖 AI, Databases & IoT
 
 ![AI Agents](https://img.shields.io/badge/AI_Agents-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-5C4EE5?style=for-the-badge)
-![Gemini AI](https://img.shields.io/badge/Gemini_AI-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
 ![Modbus TCP](https://img.shields.io/badge/Modbus_TCP-00599C?style=for-the-badge)
-![I2C](https://img.shields.io/badge/I2C-555555?style=for-the-badge)
 ![UART](https://img.shields.io/badge/UART-555555?style=for-the-badge)
+![I2C](https://img.shields.io/badge/I2C-555555?style=for-the-badge)
+
+**Concepts:** MCP tools, AI-agent integration, SQL, database synchronization, sensor communication, edge computing, and data analysis.
 
 ---
 
 ## ⚙️ Engineering Experience
 
-- **Cloud & Backend:** AWS infrastructure, serverless workflows, APIs, PostgreSQL, and distributed systems.
-- **AI Engineering:** AI agents, MCP tools, LLM integrations, and automated data analysis.
-- **DevOps:** CI/CD pipelines, Docker, Linux administration, deployment automation, and monitoring.
-- **IoT & Networking:** Raspberry Pi, industrial protocols, edge-to-cloud communication, SSH, and Tailscale.
+### ☁️ Backend & AWS
+
+Working on backend systems that connect cloud infrastructure, databases, and remote devices.
+
+- Python services, REST APIs, and PostgreSQL data processing.
+- AWS EC2, Lambda, RDS, EventBridge, IAM, and networking configuration.
+- Local-to-cloud database synchronization and scheduled operations.
+- Debugging backend services, SQL queries, and connectivity issues.
+
+### 🚀 DevOps & Linux
+
+Working with Linux-based environments and deployment workflows.
+
+- Configuring Linux servers, SSH access, and systemd services.
+- GitHub workflows, automated testing, CI/CD, and deployment verification.
+- Docker-based applications and shell scripting.
+- Remote access, network troubleshooting, and service monitoring.
+
+### 🤖 AI Agents & MCP
+
+Working on integrations between AI agents, backend services, and structured data.
+
+- MCP servers and tools for database-backed operations.
+- AWS AgentCore and agent-to-backend communication.
+- Data analysis, monitoring, and automated recommendation workflows.
+- Integrating AI functionality with existing backend infrastructure.
+
+### 📡 IoT & Edge Computing
+
+Working with Raspberry Pi devices and sensor-based systems.
+
+- Raspberry Pi setup, Linux configuration, and background services.
+- Sensor and controller communication using Modbus, I2C, and UART.
+- Edge-to-cloud data synchronization.
+- Remote device connectivity, troubleshooting, and security considerations.
 
 ---
 
@@ -83,9 +114,13 @@ I enjoy building end-to-end systems combining backend services, AWS, AI agents, 
 
 ### 🔹 [SocketRunner — Real-Time Server–Unity Communication](https://github.com/roeeblo/SocketRunner)
 
-Real-time communication between a **Node.js WebSocket server and Unity client**, with a browser controller, command-based architecture, and automated testing.
+A real-time communication system between a **Node.js WebSocket server and a Unity client**, featuring a browser controller and command-based architecture.
 
-**Stack:** Node.js, WebSockets, Unity, C#, MongoDB, Docker, Jest, GitHub Actions.
+- WebSocket communication and command execution.
+- Unit and integration tests, Docker, and GitHub Actions.
+- Optional MongoDB integration.
+
+**Stack:** Node.js, WebSockets, Unity, C#, MongoDB, Docker, Jest.
 
 [Live Controller](https://socketrunner.onrender.com)
 
@@ -93,9 +128,13 @@ Real-time communication between a **Node.js WebSocket server and Unity client**,
 
 ### 🔹 [PhishShield — AI-Powered Phishing Detection](https://github.com/roeeblo/Java_SB---PhishShield)
 
-AI-powered phishing detection for SMS, emails, and URLs, featuring **Gemini AI integration**, Hebrew support, REST APIs, and automated security checks.
+An AI-powered service that analyzes suspicious SMS messages, emails, and URLs using **Google Gemini AI**.
 
-**Stack:** Java 21, Spring Boot, Gemini AI, Docker, GitHub Actions, Swagger, CodeQL.
+- REST API with Spring Boot and Gemini integration.
+- Hebrew support, PII sanitization, and rate limiting.
+- Docker, CI/CD, and automated security scanning.
+
+**Stack:** Java 21, Spring Boot, Gemini AI, Docker, GitHub Actions, CodeQL.
 
 [Live Demo](https://phishshield.runmydocker-app.com)
 
@@ -103,13 +142,17 @@ AI-powered phishing detection for SMS, emails, and URLs, featuring **Gemini AI i
 
 ### 🔹 [Smart Job Tracker — Full-Stack & DevOps](https://github.com/roeeblo/JS_Smart_Job_Tracker)
 
-Full-stack job management platform with JWT authentication, analytics, containerized services, CI/CD, Kubernetes, and AWS deployment.
+A full-stack job application management platform with authentication, tracking, and analytics.
 
-**Stack:** React, Node.js, Express, PostgreSQL, Docker, Kubernetes, GitHub Actions, AWS EC2.
+- React frontend and Node.js REST API.
+- PostgreSQL and JWT authentication.
+- Docker, Kubernetes configurations, CI/CD, and AWS EC2 deployment.
+
+**Stack:** React, Node.js, Express, PostgreSQL, Docker, Kubernetes, GitHub Actions, AWS.
 
 ---
 
-![Profile Picture](https://github.com/roeeblo.png?size=100)
+![Profile](https://github.com/roeeblo.png?size=100)
 
 **Always learning. Always building. Always improving.**
 
