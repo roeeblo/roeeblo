@@ -13,7 +13,7 @@ My main interests are **Backend Development, Cloud Infrastructure, DevOps, and A
 
 I work with **Python, JavaScript, PostgreSQL, AWS, and Linux**, integrating backend services, cloud infrastructure, AI agents, and IoT devices.
 
-I enjoy understanding how systems work end-to-end — from writing code and designing databases to deploying services, automating workflows, and troubleshooting real-world problems.
+I enjoy understanding how systems work end-to-end: from writing code and designing databases to deploying services, automating workflows, and troubleshooting real-world problems.
 
 ---
 
