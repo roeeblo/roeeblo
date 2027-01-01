@@ -1,14 +1,13 @@
 
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Roee%20Bloch&fontSize=40&fontAlignY=35&animation=fadeIn)
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Computer+Science+Graduate;Python+%7C+JavaScript+%7C+Backend;AWS+%7C+Linux+%7C+DevOps;AI+Agents+%7C+MCP+%7C+IoT)
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Computer+Science;Python+%7C+JavaScript+%7C+Backend;AWS+%7C+Linux+%7C+DevOps;AI+Agents+%7C+MCP+%7C+IoT)
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a **B.Sc. Computer Science graduate** from **Holon Institute of Technology (2022–2025)**.
-
+I'm a **B.Sc. in Computer Science**.
 My main interests are **Backend Development, Cloud Infrastructure, DevOps, and AI-powered systems**.
 
 I work with **Python, JavaScript, PostgreSQL, AWS, and Linux**, integrating backend services, cloud infrastructure, AI agents, and IoT devices.
